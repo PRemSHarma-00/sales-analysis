@@ -89,10 +89,19 @@ E-COM/
 
 ## Key Insights
 
-- Technology generated the highest sales.
-- Certain sub-categories achieved high sales but low profitability.
-- Sales performance varied significantly across regions.
-- Seasonal trends influenced revenue throughout the year.
+- **Technology** was the top-performing category, generating **$836K in sales** and **$145K in profit** — highest on both metrics.
+- **Furniture** underperformed due to losses in Tables (-$17.7K) and Bookcases (-$3.5K), despite strong sales volume.
+- **Discounts above 20%** on Tables consistently led to negative profit, with average profit dropping from **+$184 at 0% discount to -$239 at 50% discount**.
+- **Texas** was the largest loss-making state (-$25.7K) despite generating $170K in revenue, indicating pricing or product mix issues.
+- The business showed **consistent YoY growth** from 2015–2017, with revenue increasing from $470K to $733K.
+- **Top 10% of customers contributed 30.6% of total revenue**, with a 98.5% repeat purchase rate.
+
+## Recommendations
+
+1. **Cap discounts on Tables and Bookcases at 20%** — beyond this threshold, every transaction is a net loss. Estimated annual profit recovery: ~$10K–15K.
+2. **Investigate Texas operations** — high revenue but the deepest losses suggest regional pricing, shipping costs, or discount issues that need auditing.
+3. **Double down on Technology** — highest margins across the board; prioritize marketing spend and inventory allocation here.
+4. **Implement a loyalty program for top customers** — the top 10% are disproportionately valuable; proactive retention here protects ~31% of revenue.
 
 ## Dataset
 
